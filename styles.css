@@ -56,10 +56,10 @@ a{color:inherit}
 .hero-grid{display:grid;gap:2.5rem 4vw;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end}
 @media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
 .ruler{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-bottom:1.25rem;color:var(--mute)}
-.lockup{font-size:2rem;font-stretch:112%;font-weight:800;text-transform:uppercase;letter-spacing:-.03em;line-height:.9;display:flex;flex-direction:column;gap:.9vw;inline-size:100%;text-fit:grow per-line-all 1400%;text-box:trim-both cap alphabetic}
+.lockup{font-size:2rem;font-stretch:112%;font-weight:800;text-transform:uppercase;letter-spacing:-.03em;line-height:.9;display:flex;flex-direction:column;gap:.9vw;inline-size:100%;text-fit:grow per-line-all 600%;text-box:trim-both cap alphabetic}
 .lockup>span{display:block;white-space:nowrap;text-box:trim-both cap alphabetic}
 .hero .lockup>span:nth-child(2){color:var(--gold)}
-@supports not (text-fit:grow){.lockup>span{inline-size:fit-content;font-size:min(var(--text-fit-scale,1)*1em,1400%)}}
+@supports not (text-fit:grow){.lockup>span{inline-size:fit-content;font-size:min(var(--text-fit-scale,1)*1em,600%)}}
 .hero-side{display:flex;flex-direction:column;gap:1.75rem;padding-bottom:.25rem}
 .hero-side .lead{font-size:clamp(1.25rem,1rem + .9vw,1.6rem);font-weight:700;font-stretch:105%;line-height:1.15;text-wrap:balance}
 .hero-side .lead em{font-style:normal;color:var(--gold)}
