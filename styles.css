@@ -132,6 +132,7 @@ a{color:inherit}
 .mail{display:block;font-stretch:112%;font-weight:800;letter-spacing:-.03em;line-height:1.05;font-size:clamp(1.75rem,.6rem + 5vw,4.5rem);text-decoration:none;word-break:break-word;border-bottom:.08em solid var(--navy);padding-bottom:.15em;width:fit-content;max-width:100%}
 .mail:hover{background:var(--navy);color:var(--gold)}
 .contact-sub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 3rem;margin-top:2rem;font-weight:600}
+.contact-logo{display:block;width:clamp(9rem,18vw,15rem);aspect-ratio:191/120;background:var(--navy);margin-top:clamp(2.5rem,1rem + 5vw,5rem);-webkit-mask:url(assets/logo.png) center/contain no-repeat;mask:url(assets/logo.png) center/contain no-repeat}
 
 /* footer */
 .foot{padding-block:2.5rem 3rem;font-size:.9375rem}
