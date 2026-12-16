@@ -84,6 +84,14 @@ a{color:inherit}
 @media (max-width:900px){.event-grid{grid-template-columns:minmax(0,1fr)}}
 .question{font-stretch:108%;font-weight:800;line-height:1.05;letter-spacing:-.02em;font-size:clamp(1.6rem,1rem + 2.2vw,2.5rem);text-wrap:balance}
 .event-facts{display:grid;gap:0;border-top:2px solid var(--navy)}
+/* sponsors */
+.sponsors{display:grid;gap:0;border-top:2px solid var(--paper)}
+.sponsor{display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:1rem 2rem;align-items:center;padding-block:clamp(1.25rem,1rem + 2vw,2.25rem);border-bottom:1px solid rgba(244,239,227,.22)}
+.sponsor .label{color:var(--gold)}
+.sponsor img{display:block;width:clamp(6.5rem,12vw,11rem);height:auto}
+.sponsor a{display:inline-block}
+.sponsor a:hover{opacity:.8}
+@media(max-width:40rem){.sponsor{grid-template-columns:1fr}.sponsor .label{margin-bottom:.25rem}}
 .event-facts div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding-block:.9rem;border-bottom:1px solid rgba(31,36,82,.35)}
 .event-facts dt{font-family:var(--mono);font-weight:500;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;padding-top:.25rem}
 .event-facts dd{font-weight:600}
